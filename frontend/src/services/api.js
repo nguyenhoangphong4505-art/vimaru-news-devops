@@ -3,8 +3,8 @@ const AUTH_BASE_URL = import.meta.env.VITE_AUTH_BASE_URL || "http://localhost:50
 
 async function request(baseUrl, path, options = {}) {
   const res = await fetch(`${baseUrl}${path}`, {
-    headers: { "Content-Type": "application/json", ...options.headers },
     ...options,
+    headers: { "Content-Type": "application/json", ...options.headers },
   });
 
   const data = await res.json().catch(() => null);
@@ -40,7 +40,6 @@ export const api = {
       headers: { Authorization: `Bearer ${token}` },
     }),
 
-  // Auth service (microservice riêng, cấp JWT cho các thao tác quản trị ở trên)
   adminLogin: (password) =>
     request(AUTH_BASE_URL, "/auth/login", {
       method: "POST",

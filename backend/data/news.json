@@ -1,16 +1,6 @@
 {
   "news": [
     {
-      "id": 1,
-      "title": "Trường Đại học Hàng hải Việt Nam khai giảng năm học mới 2026-2027",
-      "summary": "Sáng ngày 05/09/2026, Trường Đại học Hàng hải Việt Nam đã tổ chức lễ khai giảng năm học mới, chào đón hàng nghìn tân sinh viên các khoa, viện đào tạo.",
-      "content": "Sáng ngày 05/09/2026, tại cơ sở chính số 484 Lạch Tray, Lê Chân, Hải Phòng, Trường Đại học Hàng hải Việt Nam đã long trọng tổ chức Lễ khai giảng năm học 2026-2027. Buổi lễ có sự tham dự của Ban Giám hiệu nhà trường, đại diện các khoa/viện đào tạo cùng đông đảo tân sinh viên. Phát biểu khai giảng, đại diện Ban Giám hiệu nhấn mạnh định hướng phát triển nhà trường thành trung tâm đào tạo chất lượng cao về kinh tế biển và giao thông vận tải, đạt trình độ khu vực và thế giới.",
-      "thumbnail": "/images/news/khai-giang-2026.jpg",
-      "author": "Phòng Truyền thông",
-      "publishedAt": "2026-09-05T08:00:00+07:00",
-      "category": "Sự kiện"
-    },
-    {
       "id": 2,
       "title": "Thông báo tuyển sinh đại học chính quy năm 2026",
       "summary": "Trường Đại học Hàng hải Việt Nam thông báo chỉ tiêu và phương thức xét tuyển đại học chính quy năm 2026 cho các ngành đào tạo trọng điểm.",
@@ -26,9 +16,9 @@
       "summary": "Nhóm sinh viên Trường Đại học Hàng hải Việt Nam xuất sắc giành giải Nhì toàn quốc với đề tài ứng dụng công nghệ giám sát chất lượng không khí.",
       "content": "Vượt qua nhiều đội thi đến từ các trường đại học trên cả nước, nhóm sinh viên Trường Đại học Hàng hải Việt Nam đã xuất sắc giành giải Nhì cuộc thi 'Sáng tạo Thanh niên - Hành động vì không khí sạch'. Đề tài của nhóm ứng dụng công nghệ cảm biến và phân tích dữ liệu để giám sát chất lượng không khí tại khu vực cảng biển, góp phần vào mục tiêu phát triển bền vững và bảo vệ môi trường của ngành hàng hải.",
       "thumbnail": "/images/news/giai-thuong-sinh-vien.jpg",
-      "author": "Phòng Công tác Sinh viên",
+      "author": "Phòng Công tác Sinh viê",
       "publishedAt": "2026-07-15T14:00:00+07:00",
-      "category": "Hoạt động sinh viên"
+      "category": "Hoạt động sinh viê"
     },
     {
       "id": 4,
@@ -39,6 +29,16 @@
       "author": "Phòng Hợp tác Quốc tế",
       "publishedAt": "2026-06-02T10:15:00+07:00",
       "category": "Hợp tác quốc tế"
+    },
+    {
+      "id": 5,
+      "title": "aaaaaaaaaaa",
+      "summary": "abc",
+      "content": "abcd",
+      "thumbnail": "",
+      "author": "Phong",
+      "category": "Tin tức",
+      "publishedAt": "2026-12-08T02:47:16.300Z"
     }
   ]
 }
